@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Anurag — Developer, Editor and Creative Creator.">
+  <title>ANURAG | Developer & Editor</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    :root{--bg:#080b12;--panel:#111722;--muted:#a2adbd;--text:#f5f7fb;--gold:#e8b86a;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:radial-gradient(circle at 80% 5%,#263044 0,transparent 28%),radial-gradient(circle at 10% 55%,#192334 0,transparent 28%),var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,92%);margin:auto}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font:700 1.25rem 'Space Grotesk';letter-spacing:2px}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:26px;color:#c5ccda;font-size:.9rem}.navlinks a:hover{color:var(--gold)}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px;padding:75px 0}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:.78rem;letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:#71d6a0;box-shadow:0 0 14px #71d6a0}
+    h1{font:700 clamp(3.7rem,9vw,7rem)/.98 'Space Grotesk';letter-spacing:-5px;margin:22px 0}
+    h1 span{color:var(--gold)}
+    .lead{font-size:1.12rem;color:#b7c0ce;max-width:530px}
+    .roles{display:flex;gap:10px;flex-wrap:wrap;margin:27px 0 32px}
+    .chip{border:1px solid #344052;background:#151d2a;padding:9px 15px;border-radius:30px;font-size:.84rem;color:#e4e8ef}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn{padding:13px 21px;border-radius:10px;font-weight:700;font-size:.9rem;transition:.2s}
+    .primary{background:var(--gold);color:#16130d}.primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px #e8b86a33}
+    .secondary{border:1px solid #465164;color:#f4f5f8}.secondary:hover{border-color:var(--gold);color:var(--gold)}
+    .photo-area{position:relative;max-width:420px;justify-self:center;width:100%}
+    .photo-frame{padding:11px;border:1px solid #657084;border-radius:28px;background:linear-gradient(145deg,#273244,#101722);transform:rotate(2deg);box-shadow:0 30px 90px #0009}
+    .photo-frame img{width:100%;height:490px;object-fit:cover;object-position:center 42%;display:block;border-radius:19px;filter:saturate(.92)}
+    .photo-tag{position:absolute;bottom:25px;left:-28px;background:#171f2b;border:1px solid #465164;border-radius:13px;padding:12px 17px;box-shadow:0 12px 30px #0008;font-size:.82rem}
+    .photo-tag strong{color:var(--gold);display:block;font-size:1rem}
+    section{padding:75px 0}
+    .section-kicker{color:var(--gold);font-size:.75rem;letter-spacing:3px;font-weight:800;text-transform:uppercase}
+    h2{font:700 clamp(2rem,5vw,3.2rem) 'Space Grotesk';margin:10px 0 25px;letter-spacing:-1.5px}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+    .about-card,.skill-card{background:linear-gradient(145deg,#151e2b,#0e141e);border:1px solid var(--line);border-radius:18px;padding:25px}
+    .about-card p{color:#bdc6d3}.quote{font:600 1.35rem 'Space Grotesk';color:#fff;margin-bottom:14px}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:24px}
+    .skill-card{padding:22px}.skill-card .ico{font-size:1.55rem}.skill-card h3{margin:12px 0 5px;font-size:1rem}.skill-card p{font-size:.85rem;color:var(--muted)}
+    .values{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.values span{padding:8px 13px;border:1px solid var(--line);border-radius:8px;color:#c6ceda;font-size:.82rem}
+    .contact{background:linear-gradient(135deg,#171f2c,#101620);border:1px solid var(--line);border-radius:22px;padding:35px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .contact p{color:var(--muted);max-width:520px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#8994a5;font-size:.82rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{gap:13px;font-size:.78rem}.hero{grid-template-columns:1fr;padding:60px 0 45px;gap:45px}.hero-copy{order:1}.photo-area{order:0;width:min(330px,85%)}.photo-frame img{height:390px}h1{letter-spacing:-3px}.about{grid-template-columns:1fr;gap:22px}.skills{grid-template-columns:1fr 1fr}.contact{display:block}.contact .btn{display:inline-block;margin-top:20px}}
+    @media(max-width:420px){.navlinks a:nth-child(2){display:none}.skills{grid-template-columns:1fr 1fr}.photo-tag{left:-15px}.lead{font-size:1rem}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">ANU<span>RAG.</span></a>
+      <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    </nav>
+    <main>
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> Welcome to my space</div>
+          <h1>Hey, I'm<br><span>Anurag.</span></h1>
+          <p class="lead">A creative mind who loves building digital things, editing visuals and turning ideas into reality.</p>
+          <div class="roles"><span class="chip">⌘ Developer</span><span class="chip">✦ Video Editor</span><span class="chip">⚡ Creator</span></div>
+          <div class="actions"><a class="btn primary" href="#about">Explore More ↗</a><a class="btn secondary" href="#contact">Get in Touch</a></div>
+        </div>
+        <div class="photo-area">
+          <div class="photo-frame"><img src="assets/anurag.jpg" alt="Anurag standing with a bouquet beside a car"></div>
+          <div class="photo-tag">✦ <strong>PRIME ANURAG</strong>Stay real. Keep creating.</div>
+        </div>
+      </div>
+      <section id="about">
+        <div class="about">
+          <div><div class="section-kicker">A little about me</div><h2>Creating with<br>purpose.</h2></div>
+          <div class="about-card"><div class="quote">“No need for attention, I prefer respect.”</div><p>I'm Anurag — interested in technology, creativity and learning new things. I enjoy working on developer projects, making edits and exploring fresh ideas. Calm mindset, focused work and always improving.</p><div class="values"><span>Stay Real</span><span>Work Hard</span><span>Never Give Up</span><span>Respect Everyone</span></div></div>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="section-kicker">What I do</div><h2>My creative side.</h2>
+        <div class="skills">
+          <div class="skill-card"><div class="ico">⌨️</div><h3>Developer</h3><p>Exploring code and building useful digital projects.</p></div>
+          <div class="skill-card"><div class="ico">🎬</div><h3>Video Editor</h3><p>Creating clean edits with style and attention to detail.</p></div>
+          <div class="skill-card"><div class="ico">🚀</div><h3>Digital Creator</h3><p>Turning creative concepts into things people can enjoy.</p></div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="contact"><div><div class="section-kicker">Let's connect</div><h2>Have an idea?</h2><p>For collaborations, creative projects or just a friendly hello, feel free to reach out.</p></div><a class="btn primary" href="mailto:hello@example.com">Email Me ↗</a></div>
+      </section>
+    </main>
+    <footer><div class="wrap"><span>© <span id="year"></span> ANURAG. All rights reserved.</span><span>Designed with focus ✦</span></div></footer>
+  </div>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
